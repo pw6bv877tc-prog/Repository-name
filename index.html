@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>درع الأمان الرقمي | التوعية بالأمن السيبراني</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #1e293b;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #38bdf8;
+        }
+        header h1 {
+            color: #38bdf8;
+            font-size: 1.5rem;
+        }
+        nav a {
+            color: #f8fafc;
+            text-decoration: none;
+            margin-right: 1.5rem;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #38bdf8;
+        }
+        .hero {
+            text-align: center;
+            padding: 5rem 1rem;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #38bdf8;
+        }
+        .hero p {
+            max-width: 650px;
+            margin: 0 auto 2rem;
+            color: #cbd5e1;
+            font-size: 1.1rem;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #38bdf8;
+            color: #0f172a;
+            padding: 0.8rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.2s, background-color 0.3s;
+        }
+        .btn:hover {
+            background-color: #0ea5e9;
+            transform: translateY(-2px);
+        }
+        section.content {
+            padding: 4rem 5%;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 2.5rem;
+            color: #38bdf8;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        .card {
+            background-color: #1e293b;
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        .card p {
+            color: #cbd5e1;
+        }
+        footer {
+            background-color: #1e293b;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 4rem;
+            border-top: 1px solid #334155;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>درع الأمان الرقمي</h1>
+        <nav>
+            <a href="#home">الرئيسية</a>
+            <a href="#tips">نصائح الأمان</a>
+            <a href="#threats">المخاطر الشائعة</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>احمِ بياناتك وكن بأمان في العالم الرقمي</h2>
+        <p>الأمن السيبراني مسؤولية الجميع. تعرّف على أهم القواعد والممارسات البسيطة التي تحمي حساباتك ومعلوماتك الشخصية من الاختراق والتصيد الإلكتروني.</p>
+        <a href="#tips" class="btn">ابدأ التعلّم الآن</a>
+    </section>
+
+    <section id="tips" class="content">
+        <h2 class="section-title">أهم نصائح الأمان الرقمي</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>كلمات المرور القوية</h3>
+                <p>استخدم كلمات مرور طويلة تحتوي على أحرف كبيرة وصغيرة وأرقام ورموز، وتجنب تكرار نفس كلمة المرور في أكثر من حساب.</p>
+            </div>
+            <div class="card">
+                <h3>التحقق بخطوتين (2FA)</h3>
+                <p>فعّل ميزة المصادقة الثنائية في جميع حساباتك المهمة لإضافة طبقة حماية إضافية تمنع دخول أي شخص غير مصرح له.</p>
+            </div>
+            <div class="card">
+                <h3>الحذر من الروابط المشبوهة</h3>
+                <p>لا تضغط على أي روابط غير موثوقة تصل عبر الرسائل أو البريد الإلكتروني، وتأكد دائماً من عنوان الموقع قبل إدخال بياناتك.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="threats" class="content">
+        <h2 class="section-title">المخاطر الشائعة على الإنترنت</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>التصيد الإلكتروني</h3>
+                <p>محاولات خداع المستخدمين عبر رسائل مزيفة لسرقة كلمات المرور أو المعلومات البنكية والشخصية.</p>
+            </div>
+            <div class="card">
+                <h3>البرمجيات الخبيثة</h3>
+                <p>برامج وملفات ضارة تصيب الأجهزة عند تحميل تطبيقات أو ملفات من مصادر غير رسمية أو غير موثوقة.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>تصميم الطالبة: (هناء محمد الحسين ) بمساعدة الذكاء الاصطناعي، وإشراف المعلمة: هدى العتيبي.</p>
+    </footer>
+
+</body>
+</html>
